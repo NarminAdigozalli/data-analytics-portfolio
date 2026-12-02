@@ -1,0 +1,17 @@
+Genre,Avg runtime (min),Movies
+Classic Movies,119.0,116
+Action & Adventure,114.0,859
+Dramas,113.0,2427
+Romantic Movies,111.0,616
+International Movies,110.0,2752
+Thrillers,107.0,577
+Music & Musicals,106.0,375
+Sci-Fi & Fantasy,106.0,243
+Comedies,104.0,1674
+Independent Movies,101.0,756
+Horror Movies,98.0,357
+Sports Movies,95.0,219
+LGBTQ Movies,94.0,102
+Documentaries,82.0,869
+Children & Family Movies,80.0,641
+Stand-Up Comedy,67.0,343

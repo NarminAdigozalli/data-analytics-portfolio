@@ -1,0 +1,6 @@
+tenure_band,customers,churn_rate_pct
+0-5 months,1371,54.3
+6-11 months,698,36.5
+12-23 months,1047,29.5
+24-47 months,1624,20.9
+48+ months,2303,9.6
